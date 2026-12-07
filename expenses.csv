@@ -1,0 +1,17 @@
+date,category,amount,description
+2026-11-01,Food,250.0,Lunch
+2026-11-02,Transport,120.0,Bus fare
+2026-11-03,Shopping,899.0,Clothes
+2026-11-04,Food,,Dinner - amount missing
+2026-11-05,Bills,1500.0,Electricity
+2026-11-06,Food,180.0,Breakfast
+2026-11-07,Transport,80.0,Auto
+2026-11-08,Shopping,450.0,Groceries
+2026-11-09,,300.0,Category missing
+2026-11-10,Bills,700.0,Internet
+2026-11-11,Food,220.0,Snacks
+2026-11-12,Transport,100.0,Metro
+2026-11-13,Shopping,650.0,Shoes
+2026-11-01,Food,250.0,Lunch
+2026-11-15,Bills,0.0,No-cost entry (boundary case)
+,Food,160.0,Date missing
